@@ -13,4 +13,3 @@ Welcome to the <app-name> wiki!
 * [Php documentation](http://php.net/docs.php)
 * [SQL Tutorial](http://www.w3schools.com/sql/)
 * [ArrestDB is a "plug-n-play" RESTful API for SQLite, MySQL and PostgreSQL databases.](https://github.com/alixaxel/ArrestDB)
-* 

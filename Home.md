@@ -1,4 +1,4 @@
-Welcome to the <app-name> wiki!
+## Welcome to the <app-name> wiki!
 
 
 ## Installation

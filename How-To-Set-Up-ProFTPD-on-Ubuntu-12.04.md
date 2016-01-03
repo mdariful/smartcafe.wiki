@@ -18,7 +18,15 @@ You can quickly install ProFTP on your VPS in the command line:
 While the file is installing, you will be given the choice to run your VPS as an inetd or standalone server. Choose the standalone option.
 
 Once the file finishes downloading, the ProFTPD server will be on your droplet. However, we still have to make a few changes to the configuration.
+## Method to changing USERS default home directory
 
+Make sure following line exists
+
+`chroot_local_user=YES`
+Set User HOME Directory to /var/www/ , if you want to change for existing user then you can use :
+
+`usermod --home /var/www/ username`
+then set required permission on /var/www/
 ## Step Two—Configure ProFTP
 
 Once ProFTPD is installed, you can make the needed adjustments in the configuration. Unlike some other FTP configurations, ProFTPD disables anonymous login from the outset and we only need to make a couple of alterations in the config file.

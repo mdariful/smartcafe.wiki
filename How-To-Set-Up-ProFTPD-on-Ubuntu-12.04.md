@@ -58,7 +58,5 @@ Alternatively, you can reach the FTP server through the command line by typing:
 
 Then you can use the word, "exit," to get out of the FTP shell.
 
-By Etel Sverdlov
-
 [1]: https://www.digitalocean.com/community/articles/how-to-configure-proftpd-to-use-sftp-instead-of-ftp
   

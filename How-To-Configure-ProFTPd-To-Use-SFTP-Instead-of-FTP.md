@@ -19,7 +19,8 @@ We will show you how to configure this on an Ubuntu 12.04 VPS, but most distribu
 
 The ProFTPd software is in Ubuntu's default repositories. We can install it by typing:
 
-    sudo apt-get update &amp;&amp; sudo apt-get install proftpd
+    `sudo apt-get update`
+    `sudo apt-get install proftpd`
 
 Choose "stand alone" when prompted during installation.
 

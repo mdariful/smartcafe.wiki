@@ -88,7 +88,7 @@ Now we will go ahead and create the valid user information.
 
 Start by creating a htpasswd file. Use the htpasswd command, and place the file in a directory of your choice as long as it is not accessible from a browser. Although you can name the password file whatever you prefer, the convention is to name it .htpasswd.
 
-    sudo htpasswd -c _/etc/apache2/.phpmyadmin.htpasswd_ _username_
+    sudo htpasswd -c /etc/apache2/.phpmyadmin.htpassw username
 
 A prompt will ask you to provide and confirm your password.
 

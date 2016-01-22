@@ -13,3 +13,7 @@
 `sudo a2enmod ssl`
 
 `chown www-data:www-data forlder or file`
+
+`sudo a2enmod expires`
+
+`apachectl -t -D DUMP_MODULES`
